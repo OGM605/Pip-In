@@ -3,61 +3,93 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Download-for%20Windows-9697FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
+  <a href="https://github.com/OGM605/Pip-In/releases/latest/download/PIP-IN-Setup.exe"><img src="images/download.svg" alt="Download PIP IN for Windows" width="420"></a>
 </p>
 
-<p align="center">Windows 10 / 11 (64-bit) &nbsp;·&nbsp; free &nbsp;·&nbsp; no account needed</p>
+<p align="center"><b>One click downloads the app.</b> Nothing else on this page is needed.<br>
+<b dir="rtl">לחיצה אחת על הכפתור מורידה את האפליקציה.</b></p>
 
----
+<table align="center">
+  <tr>
+    <th width="33%">1 · Download</th>
+    <th width="33%">2 · Open the file</th>
+    <th width="33%">3 · Install</th>
+  </tr>
+  <tr>
+    <td align="center">Press the button above.<br>If the browser hesitates, choose <b>Keep</b>.</td>
+    <td align="center">If Windows says <i>"protected your PC"</i>:<br><b>More info → Run anyway</b></td>
+    <td align="center">Choose <b>Yes</b> for administrator access,<br>then press <b>Install</b>.</td>
+  </tr>
+</table>
 
-## Pick a time. Lock in.
-Study for a set duration or until a time of your choice. Choose a rhythm (Pomodoro, 50/10, 52/17, 90/20, class rhythm or straight focus) and see your breaks before you start. A small garden grows with every day you study.
+<p align="center"><sub>Windows shows these warnings because the file is not code-signed.<br>After this, updates install by themselves.</sub></p>
 
-<img src="images/focus.png" alt="The Focus page: a time picker, study rhythms, the weekly garden and Pip" width="100%">
-
-## No stop button
-While you focus, distracting apps and websites are closed. Chrome, Edge, Brave and Firefox are covered, and your browser stays open. During breaks everything opens again, then closes by itself. Music, Moodle and study tools stay available.
-
-<img src="images/session.png" alt="A running session with the timer, the next break and what was blocked" width="100%">
-
-## Plan your day
-Write tasks for the week, give them a time and a length, and press **Start** to lock in on one. When its time comes, Pip asks if you made it. Study blocks on a weekly schedule start on their own.
-
-<img src="images/plan.png" alt="The Plan page with today's tasks and notes" width="100%">
-
-## Meet Pip
-Studying earns **seeds**. Spend them on Pips, hats, dances and confetti, from common to legendary. Every week for a year there is a **limited** Pip, sold once and then gone forever.
-
-<img src="images/pips.png" alt="A collection of Pip characters" width="100%">
-
-<img src="images/limited.png" alt="The limited shelf with this week's Pip and the ones coming up" width="100%">
-
----
-
-## Install
-1. Open the [latest release](../../releases/latest) and download **PIP-IN-Setup.exe** (under *Assets*).
-2. Run it. The file is not code-signed, so Windows may say *"Windows protected your PC"*: choose **More info > Run anyway**.
-3. Allow administrator access (it adds a background service) and press **Install**.
-
-Updates arrive by themselves. PIP IN can be removed between sessions from **Windows Settings > Apps**.
-
-## Good to know
-- A running session **cannot be stopped or paused**. That is the point, so start with a short one.
-- It helps you keep a promise to yourself. An administrator of the computer can always get around it.
-- No list covers the whole web. You can add your own sites and apps, or allow ones you need.
-
-## Your data
-Signing in is optional. **Without an account, your study data is not uploaded.** With one, your study history, tasks and note, block and allow lists, schedule, settings and Pips are saved so they follow you between computers. The person who runs PIP IN can read what is stored. You can delete your account and that data inside the app at any time.
-
----
+<details>
+<summary><b>🇮🇱 הוראות התקנה בעברית</b></summary>
 
 <div dir="rtl">
 
-## התקנה בעברית
-1. נכנסים ל[גרסה האחרונה](../../releases/latest) ומורידים את <code>PIP-IN-Setup.exe</code> (תחת Assets).
-2. מפעילים. אם Windows מזהיר, לוחצים <b>More info</b> ואז <b>Run anyway</b>.
-3. מאשרים הרשאת מנהל ולוחצים <b>Install</b>.
+1. לוחצים על כפתור ההורדה. אם הדפדפן מהסס, בוחרים <b>Keep</b> (שמירה).
+2. פותחים את הקובץ. אם Windows מזהיר, לוחצים <b>More info</b> ואז <b>Run anyway</b>. האזהרה מופיעה כי הקובץ לא חתום.
+3. מאשרים הרשאת מנהל ולוחצים <b>Install</b>. מכאן העדכונים מותקנים לבד.
 
 <b>שימו לב:</b> אי אפשר לעצור סשן באמצע, אז כדאי להתחיל בסשן קצר.
 
 </div>
+</details>
+
+---
+
+## What you get
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="images/focus.png" alt="The Focus page: a time picker, study rhythms, the weekly garden and Pip">
+      <h3>Pick a time. Lock in.</h3>
+      Study for a duration or until a set time, in the rhythm you like. Your breaks are shown before you start, and a small garden grows with every day you study.
+    </td>
+    <td width="50%" valign="top">
+      <img src="images/session.png" alt="A running session with the timer, the next break and what was blocked">
+      <h3>No stop button</h3>
+      Distracting apps and websites are closed while you focus, in Chrome, Edge, Brave and Firefox. Breaks open everything. Music, Moodle and study tools stay available.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="images/plan.png" alt="The Plan page with today's tasks and notes">
+      <h3>Plan your week</h3>
+      Give a task a time and a length and press <b>Start</b> to lock in on it. Pip asks if you made it. Weekly study blocks start on their own.
+    </td>
+    <td width="50%" valign="top">
+      <img src="images/limited.png" alt="The limited shelf with this week's Pip and the ones coming up">
+      <h3>Weekly limited Pips</h3>
+      Every week for a year there is a new limited Pip for 1,500 seeds. Each is sold once, then gone forever.
+    </td>
+  </tr>
+</table>
+
+## Meet Pip
+Studying earns **seeds**. Spend them on Pips, hats, dances and confetti, from common to legendary.
+
+<img src="images/pips.png" alt="A collection of Pip characters" width="100%">
+
+---
+
+<details>
+<summary><b>Good to know before you start</b></summary>
+
+- A running session **cannot be stopped or paused**. That is the point, so start with a short one.
+- It helps you keep a promise to yourself. An administrator of the computer can always get around it.
+- No list covers the whole web. You can add your own sites and apps, or allow ones you need.
+- It adds a background service, which is why it needs administrator rights.
+- Remove it between sessions from **Windows Settings → Apps → Installed apps**.
+
+</details>
+
+<details>
+<summary><b>Your data</b></summary>
+
+Signing in is optional. **Without an account, your study data is not uploaded.** With one, your study history, tasks and note, block and allow lists, schedule, settings and Pips are saved so they follow you between computers. The person who runs PIP IN can read what is stored. You can delete your account and that data inside the app at any time.
+
+</details>
