@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIP IN · ללמוד בלי הסחות דעת</title>
+<meta name="description" content="PIP IN: אפליקציה חינמית ל-Windows שחוסמת הסחות דעת בזמן לימוד.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M33 14C32 8 36 4 40 3' stroke='%2348BE84' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Cpath d='M32 12C52 12 60 32 60 44S48 61 32 61S4 56 4 44S12 12 32 12Z' fill='%238788F5'/%3E%3Ccircle cx='23' cy='36' r='5' fill='%23211B3B'/%3E%3Ccircle cx='41' cy='36' r='5' fill='%23211B3B'/%3E%3Cpath d='M24 47Q32 55 40 47' stroke='%23211B3B' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root { --bg:#0a0a0c; --card:#131318; --line:#25252e; --text:#f2f2f4; --soft:#b5b5c2; --quiet:#83838f; --accent:#9697ff; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font: 17px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; overflow-x: hidden; }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+  header { display: flex; justify-content: space-between; align-items: center; padding-top: 20px; padding-bottom: 8px; }
+  .brand { font-weight: 700; letter-spacing: 1px; direction: ltr; }
+  .lang { background: none; border: 1px solid var(--line); color: var(--soft); border-radius: 999px; padding: 6px 16px; font: inherit; font-size: 14px; cursor: pointer; }
+  .lang:hover { border-color: var(--accent); color: var(--text); }
+  .hero { text-align: center; padding: 36px 0 56px; position: relative; }
+  .hero::before { content: ""; position: absolute; inset: -80px 0 auto; height: 480px; background: radial-gradient(closest-side, rgba(150,151,255,.22), transparent); pointer-events: none; }
+  .hero > * { position: relative; }
+  .pip { width: 150px; height: 160px; animation: float 4s ease-in-out infinite; }
+  @keyframes float { 50% { transform: translateY(-10px); } }
+  h1 { font-size: clamp(34px, 7vw, 60px); line-height: 1.15; margin: 14px 0 10px; }
+  .lead { color: var(--soft); font-size: clamp(17px, 2.6vw, 21px); max-width: 620px; margin: 0 auto 30px; }
+  .download { display: inline-flex; align-items: center; gap: 14px; background: linear-gradient(135deg, #9c9dff, #6d6ee8); color: #fff; text-decoration: none; font-weight: 700; font-size: 22px; padding: 18px 40px; border-radius: 20px; box-shadow: 0 14px 40px rgba(120,121,240,.35); transition: transform .15s, box-shadow .15s; }
+  .download:hover { transform: translateY(-2px); box-shadow: 0 18px 48px rgba(120,121,240,.5); }
+  .download:focus-visible, .lang:focus-visible, summary:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  .under { color: var(--quiet); font-size: 14px; margin-top: 14px; }
+  .phone { display: none; margin: 18px auto 0; max-width: 460px; background: #2a2314; border: 1px solid #6b5521; color: #ffdf94; border-radius: 14px; padding: 12px 16px; font-size: 15px; }
+  section { padding: 34px 0; }
+  h2 { text-align: center; font-size: clamp(24px, 4vw, 32px); margin-bottom: 24px; }
+  .steps, .features { display: grid; gap: 16px; }
+  .steps { grid-template-columns: repeat(3, 1fr); }
+  .step { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px; text-align: center; }
+  .num { width: 40px; height: 40px; border-radius: 50%; background: rgba(150,151,255,.16); color: var(--accent); display: grid; place-items: center; font-weight: 700; margin: 0 auto 12px; }
+  .step h3 { margin-bottom: 6px; font-size: 19px; }
+  .step p, .feature p { color: var(--soft); font-size: 15.5px; }
+  bdi { font-weight: 700; color: var(--text); }
+  .features { grid-template-columns: repeat(2, 1fr); }
+  .feature { background: var(--card); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+  .feature img { display: block; width: 100%; height: auto; border-bottom: 1px solid var(--line); }
+  .feature div { padding: 18px 22px 22px; }
+  .feature h3 { font-size: 20px; margin-bottom: 4px; }
+  .pips { width: 100%; height: auto; border-radius: 20px; border: 1px solid var(--line); background: #101014; }
+  .center { text-align: center; color: var(--soft); max-width: 600px; margin: -10px auto 22px; }
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 20px; margin: 10px auto; max-width: 720px; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { color: var(--soft); margin-top: 10px; font-size: 15.5px; }
+  footer { text-align: center; color: var(--quiet); font-size: 13px; padding: 30px 20px 44px; }
+  .en { display: none; }
+  html[lang="en"] .en { display: revert; }
+  html[lang="en"] .he { display: none; }
+  @media (max-width: 760px) { .steps, .features { grid-template-columns: 1fr; } .download { font-size: 19px; padding: 16px 28px; } }
+  @media (prefers-reduced-motion: reduce) { .pip { animation: none; } .download { transition: none; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <span class="brand">PIP IN</span>
+  <button class="lang" type="button" id="lang">English</button>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <svg class="pip" viewBox="-110 -150 220 260" aria-hidden="true">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c0bfff"/><stop offset="1" stop-color="#7677f0"/></linearGradient></defs>
+      <path d="M2 -88C0 -108 8 -122 20 -126" stroke="#48be84" stroke-width="9" fill="none" stroke-linecap="round"/>
+      <path d="M16 -124C24 -146 56 -148 66 -140C58 -120 32 -114 16 -124Z" fill="#69db9f"/>
+      <path d="M0 -92C66 -92 100 -24 100 32C100 84 56 102 0 102C-56 102 -100 84 -100 32C-100 -24 -66 -92 0 -92Z" fill="url(#g)"/>
+      <path d="M-62 -26C-54 -52 -34 -66 -20 -68C-36 -52 -44 -36 -48 -20C-50 -12 -64 -14 -62 -26Z" fill="#fff" opacity=".55"/>
+      <ellipse cx="-32" cy="6" rx="12" ry="16" fill="#211b3b"/><ellipse cx="32" cy="6" rx="12" ry="16" fill="#211b3b"/>
+      <circle cx="-28" cy="0" r="4.5" fill="#fff"/><circle cx="36" cy="0" r="4.5" fill="#fff"/>
+      <ellipse cx="-54" cy="34" rx="14" ry="8" fill="#e77fb5" opacity=".6"/><ellipse cx="54" cy="34" rx="14" ry="8" fill="#e77fb5" opacity=".6"/>
+      <path d="M-26 38Q0 62 26 38" stroke="#211b3b" stroke-width="11" fill="none" stroke-linecap="round"/>
+    </svg>
+
+    <h1><span class="he">ללמוד בלי הסחות דעת</span><span class="en">Study without distractions</span></h1>
+    <p class="lead">
+      <span class="he">בוחרים זמן ונועלים. אתרים ואפליקציות שמסיחים את הדעת נסגרים, ואין כפתור עצירה.</span>
+      <span class="en">Pick a time and lock in. Distracting sites and apps close, and there is no stop button.</span>
+    </p>
+
+    <a class="download" href="https://github.com/OGM605/Pip-In/releases/latest/download/PIP-IN-Setup.exe">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6 10l6 6 6-6M5 21h14"/></svg>
+      <span class="he">להורדה בחינם</span><span class="en">Download free</span>
+    </a>
+    <p class="under">
+      <span class="he">ל-Windows 10 / 11 (64 ביט) · קובץ אחד · בערך 140MB</span>
+      <span class="en">Windows 10 / 11 (64-bit) · one file · about 140 MB</span>
+    </p>
+    <p class="phone" id="phone">
+      <span class="he">PIP IN עובד רק במחשב Windows. כדאי לפתוח את הדף הזה במחשב.</span>
+      <span class="en">PIP IN runs only on Windows computers. Open this page on your PC.</span>
+    </p>
+  </div>
+
+  <section>
+    <h2><span class="he">מתקינים בשלושה צעדים</span><span class="en">Install in three steps</span></h2>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3><span class="he">מורידים</span><span class="en">Download</span></h3>
+        <p><span class="he">לוחצים על כפתור ההורדה. אם הדפדפן מהסס, בוחרים <bdi>Keep</bdi>.</span>
+           <span class="en">Press the download button. If the browser hesitates, choose <bdi>Keep</bdi>.</span></p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3><span class="he">פותחים</span><span class="en">Open</span></h3>
+        <p><span class="he">אם Windows מזהיר, לוחצים <bdi>More info</bdi> ואז <bdi>Run anyway</bdi>. האזהרה מופיעה כי הקובץ לא חתום.</span>
+           <span class="en">If Windows warns you, press <bdi>More info</bdi>, then <bdi>Run anyway</bdi>. The warning appears because the file is not code-signed.</span></p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3><span class="he">מתקינים</span><span class="en">Install</span></h3>
+        <p><span class="he">מאשרים הרשאת מנהל ולוחצים <bdi>Install</bdi>. מכאן העדכונים מותקנים לבד.</span>
+           <span class="en">Allow administrator access and press <bdi>Install</bdi>. After this, updates install by themselves.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="he">מה יש בפנים</span><span class="en">What's inside</span></h2>
+    <div class="features">
+      <article class="feature">
+        <img src="images/focus.png" width="1680" height="1140" loading="lazy" alt="The Focus page with a time picker, study rhythms, a weekly garden and Pip">
+        <div>
+          <h3><span class="he">בוחרים זמן ונועלים</span><span class="en">Pick a time, lock in</span></h3>
+          <p><span class="he">לפי משך או עד שעה מסוימת, בקצב שנוח לכם. את ההפסקות רואים מראש, וגינה קטנה גדלה עם כל יום לימוד.</span>
+             <span class="en">By duration or until a set time, in your rhythm. See your breaks first, and grow a small garden every day you study.</span></p>
+        </div>
+      </article>
+      <article class="feature">
+        <img src="images/session.png" width="1680" height="1140" loading="lazy" alt="A running session with the timer, the next break and what was blocked">
+        <div>
+          <h3><span class="he">אין כפתור עצירה</span><span class="en">No stop button</span></h3>
+          <p><span class="he">הסחות הדעת נסגרות ב-Chrome, Edge, Brave ו-Firefox. בהפסקות הכל נפתח. Moodle, מוזיקה וכלי לימוד נשארים זמינים.</span>
+             <span class="en">Distractions close in Chrome, Edge, Brave and Firefox. Breaks open everything. Moodle, music and study tools stay available.</span></p>
+        </div>
+      </article>
+      <article class="feature">
+        <img src="images/plan.png" width="1680" height="1140" loading="lazy" alt="The Plan page with today's tasks and notes">
+        <div>
+          <h3><span class="he">מתכננים את השבוע</span><span class="en">Plan your week</span></h3>
+          <p><span class="he">נותנים למשימה שעה ומשך ולוחצים <bdi>Start</bdi>. בסוף Pip שואל אם הצלחתם. אפשר גם לקבוע שעות לימוד שמתחילות לבד.</span>
+             <span class="en">Give a task a time and a length and press <bdi>Start</bdi>. Pip asks if you made it. Weekly study blocks start on their own.</span></p>
+        </div>
+      </article>
+      <article class="feature">
+        <img src="images/limited.png" width="1680" height="1140" loading="lazy" alt="The shop shelf with this week's limited Pip and the ones coming up">
+        <div>
+          <h3><span class="he">Pip מוגבל כל שבוע</span><span class="en">A limited Pip every week</span></h3>
+          <p><span class="he">במשך שנה, כל שבוע Pip חדש ב-1,500 גרעינים. כל אחד נמכר פעם אחת בלבד.</span>
+             <span class="en">For a year, a new one each week for 1,500 seeds. Each is sold only once.</span></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="he">תכירו את Pip</span><span class="en">Meet Pip</span></h2>
+    <p class="center">
+      <span class="he">לומדים, מרוויחים גרעינים, וקונים דמויות, כובעים, ריקודים וקונפטי.</span>
+      <span class="en">Study, earn seeds, and collect Pips, hats, dances and confetti.</span>
+    </p>
+    <img class="pips" src="images/pips.png" width="1248" height="840" loading="lazy" alt="A collection of Pip characters">
+  </section>
+
+  <section>
+    <h2><span class="he">כדאי לדעת</span><span class="en">Good to know</span></h2>
+    <details>
+      <summary><span class="he">אפשר לעצור סשן באמצע?</span><span class="en">Can I stop a session?</span></summary>
+      <p><span class="he">לא, וזו כל המטרה. כדאי להתחיל בסשן קצר. מי שמנהל את המחשב תמיד יכול לעקוף את החסימה, ואין רשימה שמכסה את כל האינטרנט.</span>
+         <span class="en">No, that is the point. Start with a short one. An administrator of the computer can always get around the block, and no list covers the whole web.</span></p>
+    </details>
+    <details>
+      <summary><span class="he">למה צריך הרשאת מנהל?</span><span class="en">Why administrator access?</span></summary>
+      <p><span class="he">מותקן שירות רקע שאחראי על החסימה ועל העדכונים. עדכונים מותקנים לבד, רק כשאין סשן והאפליקציה סגורה.</span>
+         <span class="en">A background service does the blocking and the updating. Updates install by themselves, only with no session running and the app closed.</span></p>
+    </details>
+    <details>
+      <summary><span class="he">איזה מידע נשמר?</span><span class="en">What is saved about me?</span></summary>
+      <p><span class="he">ההתחברות לא חובה, ובלי חשבון נתוני הלימוד לא עולים. עם חשבון נשמרים היסטוריית הלימוד, המשימות והפתק, רשימות החסימה וההיתר, לוח הזמנים, ההגדרות וה-Pips. מפעיל PIP IN יכול לקרוא את המידע שנשמר. אפשר למחוק את החשבון ואת המידע מתוך האפליקציה.</span>
+         <span class="en">Signing in is optional; without an account your study data is not uploaded. With one, your study history, tasks and note, block and allow lists, schedule, settings and Pips are saved. The person who runs PIP IN can read what is stored. You can delete the account and that data in the app.</span></p>
+    </details>
+    <details>
+      <summary><span class="he">איך מסירים?</span><span class="en">How do I remove it?</span></summary>
+      <p><span class="he">בין סשנים, דרך <bdi>Settings → Apps → Installed apps</bdi> ב-Windows.</span>
+         <span class="en">Between sessions, from <bdi>Windows Settings → Apps → Installed apps</bdi>.</span></p>
+    </details>
+  </section>
+</main>
+
+<footer>PIP IN</footer>
+
+<script>
+  // Hebrew first; the choice is remembered on this device only. Nothing is sent anywhere.
+  const button = document.getElementById("lang");
+  function show(lang) {
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "he" ? "rtl" : "ltr";
+    document.title = lang === "he" ? "PIP IN · ללמוד בלי הסחות דעת" : "PIP IN · Study without distractions";
+    button.textContent = lang === "he" ? "English" : "עברית";
+  }
+  button.addEventListener("click", () => {
+    const next = document.documentElement.lang === "he" ? "en" : "he";
+    show(next);
+    try { localStorage.setItem("lang", next); } catch (e) {}
+  });
+  try { if (localStorage.getItem("lang") === "en") show("en"); } catch (e) {}
+  if (!/Windows NT/.test(navigator.userAgent)) document.getElementById("phone").style.display = "block";
+</script>
+</body>
+</html>
