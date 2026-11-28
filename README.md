@@ -7,7 +7,8 @@
 </p>
 
 <p align="center"><b>One click downloads the app.</b> Nothing else on this page is needed.<br>
-<b dir="rtl">לחיצה אחת על הכפתור מורידה את האפליקציה.</b></p>
+<b dir="rtl">לחיצה אחת על הכפתור מורידה את האפליקציה.</b><br>
+<a href="https://ogm605.github.io/Pip-In/">Download page · דף ההורדה</a></p>
 
 <table align="center">
   <tr>
