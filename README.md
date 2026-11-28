@@ -25,7 +25,7 @@
 <p align="center"><sub>Windows shows these warnings because the file is not code-signed.<br>After this, updates install by themselves.</sub></p>
 
 <details>
-<summary><b>🇮🇱 הוראות התקנה בעברית</b></summary>
+<summary><b>הוראות התקנה בעברית</b></summary>
 
 <div dir="rtl">
 
