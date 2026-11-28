@@ -56,6 +56,15 @@ PIP IN closes distracting websites and apps while you study. You choose how long
   </tr>
 </table>
 
+## Study with friends
+See who is focusing right now, compare your time this week and meet the Pips your friends wear. Friends is **off until you turn it on**. You connect with a personal code, and both sides have to agree.
+
+<img src="images/friends.png" alt="The Friends page: who is studying now, this week's ranking and privacy switches, shown with sample names" width="100%">
+
+**You choose what they see.** Hide when you study, your weekly time or your Pip, or hide everything except your name. A change applies right away. Your tasks, sites and apps are never shared with friends.
+
+---
+
 ## Meet Pip, your study buddy
 Every focused minute earns **seeds**. Spend them on new Pips, hats, dances and confetti, from common to legendary.
 
@@ -78,5 +87,7 @@ Every focused minute earns **seeds**. Spend them on new Pips, hats, dances and c
 <summary><b>Accounts and your data</b></summary>
 
 An account is optional. **Without one, your study data is not uploaded.** With one, your study history, tasks and note, block and allow lists, schedule, settings and Pips are saved so they follow you between computers. The person who runs PIP IN can read what is stored. You can delete your account and that data from inside the app.
+
+**Friends** is optional and needs an account. Your friends can see your name and, unless you hide them, your Pip, whether you are focusing or on a break and until when, and your time this week. Anyone you send a request to also sees your name, and your Pip if you share it. What you hide is left out of what friends can read. Removing a friend stops their access, and **Turn off Friends** deletes your friend code, friends list, requests and the information friends see.
 
 </details>
