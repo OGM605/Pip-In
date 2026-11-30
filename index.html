@@ -26,6 +26,9 @@
   .download:focus-visible, summary:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
   .under { color: var(--quiet); font-size: 14px; margin-top: 14px; }
   .phone { display: none; margin: 18px auto 0; max-width: 460px; background: #2a2314; border: 1px solid #6b5521; color: #ffdf94; border-radius: 14px; padding: 12px 16px; font-size: 15px; }
+  .android { margin: 30px auto 0; max-width: 520px; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px 22px; }
+  .android .download { background: transparent; border: 2px solid #6d6ee8; box-shadow: none; font-size: 18px; padding: 12px 26px; }
+  .android p { color: var(--soft); font-size: 14.5px; margin-top: 12px; }
   section { padding: 34px 0; }
   h2 { text-align: center; font-size: clamp(24px, 4vw, 32px); margin-bottom: 24px; }
   .steps, .features { display: grid; gap: 16px; }
@@ -78,7 +81,13 @@
       Download for Windows
     </a>
     <p class="under">Free · Windows 10 and 11 (64-bit) · No account needed · About 140 MB</p>
-    <p class="phone" id="phone">PIP IN runs on Windows computers. Open this page on your PC to install it.</p>
+    <p class="phone" id="phone">Blocking runs on Windows computers: open this page on your PC to install it. On Android there is an early app below.</p>
+
+    <div class="android">
+      <a class="download" href="https://github.com/OGM605/Pip-In/releases/download/android-v1.1.15/PIP-IN-Android.apk">Download for Android</a>
+      <p><bdi>Early version: it does not block anything yet.</bdi> It has Pip, your weekly garden and today's tasks, and syncs them with an email account. Google sign-in is not on the phone yet. Android 8 or newer; it does not update by itself.</p>
+      <p>Open this page on the phone, download the file, open it and allow the install when Android asks.</p>
+    </div>
   </div>
 
   <section>
