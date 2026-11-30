@@ -24,6 +24,13 @@
 
 <p align="center"><sub>The warning appears because the app is not code-signed. Future updates install on their own.</sub></p>
 
+<p align="center">
+  <a href="https://github.com/OGM605/Pip-In/releases/download/android-v1.1.15/PIP-IN-Android.apk"><img src="images/download-android.svg" alt="Download PIP IN for Android, early version" width="320"></a>
+</p>
+
+<p align="center"><sub><b>The Android app is an early version and does not block anything yet.</b> It has Pip, your weekly garden and today's tasks, and syncs them with an email account. Google sign-in is not on the phone yet.<br>
+Open this page on the phone, download, open the file and allow the install when Android asks. Android 8 or newer. It does not update by itself.</sub></p>
+
 ---
 
 ## Lock in. Get it done.
